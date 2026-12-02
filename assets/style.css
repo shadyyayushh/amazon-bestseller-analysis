@@ -1,0 +1,69 @@
+
+/* Main dashboard background */
+.stApp {
+    background: linear-gradient(135deg, #0f172a, #172554);
+    color: #e2e8f0;
+}
+
+/* Main content area */
+.block-container {
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+    max-width: 1400px;
+}
+
+/* Headings */
+h1, h2, h3 {
+    color: #f8fafc !important;
+    font-weight: 750;
+}
+
+/* Normal text */
+.stApp p,
+.stApp label,
+.stApp [data-testid="stCaptionContainer"] {
+    color: #cbd5e1;
+}
+
+/* Sidebar */
+section[data-testid="stSidebar"] {
+    background-color: #111c35;
+}
+
+section[data-testid="stSidebar"] * {
+    color: #e2e8f0;
+}
+
+/* Metric cards */
+div[data-testid="stMetric"] {
+    background: #1e293b;
+    border: 1px solid #334155;
+    padding: 20px;
+    border-radius: 14px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+div[data-testid="stMetricLabel"] {
+    color: #94a3b8;
+}
+
+div[data-testid="stMetricValue"] {
+    color: #60a5fa;
+}
+
+/* Dataframe container */
+div[data-testid="stDataFrame"] {
+    border: 1px solid #334155;
+    border-radius: 12px;
+}
+
+/* Dividers */
+hr {
+    border-color: #334155;
+}
+
+/* Select boxes and multiselects */
+.stMultiSelect div[data-baseweb="select"] > div {
+    background-color: #1e293b;
+    border-color: #475569;
+}
