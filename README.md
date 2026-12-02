@@ -3,6 +3,12 @@
 
 An interactive data analytics dashboard built using Python, Pandas, Plotly, and Streamlit to explore Amazon's Top 50 bestselling books from 2009 to 2019.
 
+## 🚀 Live Demo
+
+**Try the application here:** [Amazon Bestseller Analysis Dashboard](https://amazon-bestseller-analysis-zuq3e7mui6vuv9z3xunwaq.streamlit.app/)
+
+**Source Code:** [GitHub Repository](https://github.com/shadyyayushh/amazon-bestseller-analysis)
+
 ## 🚀 Features
 
 - Interactive dashboard with KPI cards.
